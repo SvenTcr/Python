@@ -1,3 +1,5 @@
+#Sven Boender 2A
+
 class Persoon:
     def __init__(self, naam):
         self.naam = naam
